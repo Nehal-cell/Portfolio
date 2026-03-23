@@ -5,33 +5,33 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "Solid Starters",
-    category: "Low-Code Platform",
-    tools: "Angular, Next.js, NestJS, MongoDB",
+    title: "AIESEC Exchange",
+    category: "International Management",
+    tools: "Cross-cultural Collaboration, Management",
     image: "/images/Solidx.png",
   },
   {
-    title: "Radix",
-    category: "E-Commerce",
-    tools: "Angular, Next.js, NestJS, CMS",
+    title: "The Uniques Community",
+    category: "Networking & Community",
+    tools: "Community Engagement, Tech Networking",
     image: "/images/radix.png",
   },
   {
-    title: "Bond Cancellation",
-    category: "Import-Export Automation",
-    tools: "Angular, Next.js, NestJS, Workflows",
+    title: "AR Lenses & Effects",
+    category: "Augmented Reality",
+    tools: "Snap Lens Studio, AR Development",
     image: "/images/bond.png",
   },
   {
-    title: "Sapphire",
-    category: "CRM Platform",
-    tools: "AngularJS, NestJS, PostgreSQL",
+    title: "AlumnLink",
+    category: "Social Media Strategy",
+    tools: "Content Creation, Platform Growth",
     image: "/images/sapphire.png",
   },
   {
-    title: "Mpro",
-    category: "Insurance Platform",
-    tools: "React.js, Node.js, Microservices",
+    title: "Google Solution Challenge",
+    category: "Hackathon / Certification",
+    tools: "Python, Data Science, AI",
     image: "/images/Maxlife.png",
   },
 ];
